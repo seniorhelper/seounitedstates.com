@@ -25,6 +25,6 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff"
+  "background_color": "#060a1a",
+  "theme_color": "#060a1a"
 }
